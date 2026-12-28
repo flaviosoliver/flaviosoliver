@@ -111,9 +111,9 @@
 <h3 align="left">Status GitHub:</h3>
 <br>
 <p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=flaviosoliver&show_icons=true&theme=onedark&locale=en&layout=compact" alt="flaviosoliver" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=flaviosoliver&show_icons=true&theme=onedark&locale=en&layout=compact" alt="flaviosoliver" />
   <br><br>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=flaviosoliver&show_icons=true&theme=onedark&locale=en" alt="flaviosoliver" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api?username=flaviosoliver&show_icons=true&theme=onedark&locale=en" alt="flaviosoliver" />
   <br><br>
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=flaviosoliver&theme=onedark" alt="flaviosoliver" />
 </p>
